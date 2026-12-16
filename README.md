@@ -15,3 +15,7 @@ An image store for professional-style headshots and profile pictures of Kyle Dil
 ## Image rights
 
 This repository has no `LICENSE` file, so it grants no reuse terms. The images are photographs of Kyle Dilbeck. Ask before using them elsewhere.
+
+## Metadata
+
+The embedded metadata chunks (`eXIf`, `iTXt`, `tEXt`, `zTXt`) were removed from all 26 images on 2026-12-15. The pixels are unchanged and the file names are the same. Earlier commits still contain the original bytes, because the history was not rewritten.
